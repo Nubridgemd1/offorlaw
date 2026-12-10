@@ -1,8 +1,14 @@
 {
   "source": "USCIS — News & Policy",
   "feed": "https://www.uscis.gov/news/rss-feed/59144",
-  "updated": "2026-10-31T01:56:47.536Z",
+  "updated": "2026-12-10T05:44:56.719Z",
   "items": [
+    {
+      "title": "USCIS Updated Guidance on Address Reporting Requirements",
+      "link": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements",
+      "date": "Wed, 09 Dec 26 09:45:00 -0500",
+      "summary": "U.S. Citizenship and Immigration Services (USCIS) has updated policy guidance to clarify change-of-address reporting requirements for aliens in the United States and the consequences of failing to comply."
+    },
     {
       "title": "Litigation-Related Update: Sileiri Doe Class Members May Request Reopening or Reconsideration of an Adverse Decision Without a Fee",
       "link": "https://www.uscis.gov/newsroom/alerts/litigation-related-update-sileiri-doe-class-members-may-request-reopening-or-reconsideration-of-an",
@@ -44,12 +50,6 @@
       "link": "https://www.uscis.gov/newsroom/alerts/court-order-on-diversity-immigrant-visa-program-hold-policy",
       "date": "Fri, 04 Sep 26 13:40:27 -0400",
       "summary": "On Aug. 28, 2026, the U.S. District Court for the Northern District of California issued an order in&nbsp;Medani, et al., v. Trump, et al.,&nbsp;26-cv-6332 (NDCA), temporarily vacating PM-602-0193 pending further litigation. US…"
-    },
-    {
-      "title": "Recent Court Order on Hold Policies",
-      "link": "https://www.uscis.gov/newsroom/alerts/recent-court-order-on-hold-policies",
-      "date": "Fri, 28 Aug 26 14:23:49 -0400",
-      "summary": "On Aug. 24, 2026, the U.S. District Court for the Northern District of California issued an order in&nbsp;Red Eagle Law, L.C., et al., v. Joseph B. Edlow, 26-cv-04850-CRB (NDCA), enjoining PM 602-0192, and PM 602-0194."
     }
   ]
 }
