@@ -1,8 +1,14 @@
 {
   "source": "USCIS — News & Policy",
   "feed": "https://www.uscis.gov/news/rss-feed/59144",
-  "updated": "2026-12-10T05:44:56.719Z",
+  "updated": "2026-12-10T22:57:27.521Z",
   "items": [
+    {
+      "title": "DHS Terminates Temporary Protected Status for Lebanon",
+      "link": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-temporary-protected-status-for-lebanon",
+      "date": "Thu, 10 Dec 26 11:52:42 -0500",
+      "summary": "Temporary Protected Status was always meant to be just that – temporary"
+    },
     {
       "title": "USCIS Updated Guidance on Address Reporting Requirements",
       "link": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements",
@@ -44,12 +50,6 @@
       "link": "https://www.uscis.gov/newsroom/alerts/dhs-announces-rule-for-certain-children-born-in-the-united-states-to-foreign-government-employees",
       "date": "Fri, 04 Sep 26 18:26:12 -0400",
       "summary": "The Department of Homeland Security today issued an&nbsp;interim final rule amending its regulations to allow certain children born in the United States to foreign government employees who are not U.S. citizens to register as l…"
-    },
-    {
-      "title": "Court Order on Diversity Immigrant Visa Program Hold Policy",
-      "link": "https://www.uscis.gov/newsroom/alerts/court-order-on-diversity-immigrant-visa-program-hold-policy",
-      "date": "Fri, 04 Sep 26 13:40:27 -0400",
-      "summary": "On Aug. 28, 2026, the U.S. District Court for the Northern District of California issued an order in&nbsp;Medani, et al., v. Trump, et al.,&nbsp;26-cv-6332 (NDCA), temporarily vacating PM-602-0193 pending further litigation. US…"
     }
   ]
 }
