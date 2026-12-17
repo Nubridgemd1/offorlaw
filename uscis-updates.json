@@ -1,8 +1,14 @@
 {
   "source": "USCIS — News & Policy",
   "feed": "https://www.uscis.gov/news/rss-feed/59144",
-  "updated": "2026-12-17T00:14:56.622Z",
+  "updated": "2026-12-17T22:51:38.997Z",
   "items": [
+    {
+      "title": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
+      "link": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
+      "date": "Thu, 17 Dec 26 14:07:43 -0500",
+      "summary": "Today, U.S. Citizenship and Immigration Services (USCIS) published a new edition of Form N-400, Application for Naturalization that collects additional information, including aliens’ social media usernames or handles."
+    },
     {
       "title": "DHS Terminates Temporary Protected Status for Sudan",
       "link": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan",
@@ -44,12 +50,6 @@
       "link": "https://www.uscis.gov/newsroom/alerts/uscis-adjusts-eb-5-fees-to-cover-program-costs-and-strengthen-integrity-measures",
       "date": "Tue, 29 Sep 26 09:29:41 -0400",
       "summary": "U.S. Citizenship and Immigration Services (USCIS) is updating fees for the EB-5 Immigrant Investor Program to&nbsp;ensure EB-5 fees fully recover the cost of operating the program, meet statutory processing time goals, and supp…"
-    },
-    {
-      "title": "USCIS Reaches H-2B Cap for First Half of FY 2027",
-      "link": "https://www.uscis.gov/newsroom/alerts/uscis-reaches-h-2b-cap-for-first-half-of-fy-2027",
-      "date": "Fri, 11 Sep 26 09:40:20 -0400",
-      "summary": "U.S. Citizenship and Immigration Services received enough petitions to meet the congressionally established&nbsp;H-2B cap for the first half of fiscal year (FY) 2027."
     }
   ]
 }
